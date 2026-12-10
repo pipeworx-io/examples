@@ -2,7 +2,9 @@
 
 [![smithery badge](https://smithery.ai/badge/pipeworx/pipeworx)](https://smithery.ai/servers/pipeworx/pipeworx)
 
-**Live data for AI agents.** One MCP connection gives your AI access to 1,100+ data sources and 4,600+ tools — SEC filings, FDA adverse events, trade flows, mortgage rates, clinical trials, government contracts, and more.
+**Live data for AI agents.** Pipeworx is an open MCP gateway connecting AI agents to live data from 2,500+ public sources — SEC filings, FDA adverse events, trade flows, mortgage rates, clinical trials, government contracts, and more.
+
+[![pipeworx-io/pipeworx MCP server](https://glama.ai/mcp/servers/pipeworx-io/pipeworx/badges/score.svg)](https://glama.ai/mcp/servers/pipeworx-io/pipeworx)
 
 Pipeworx is not a directory. It's a metered data gateway. The data sources behind it — ATTOM, FRED, SEC EDGAR, ClinicalTrials.gov, UN Comtrade, EPA, BLS — are the same sources analysts and institutions pay thousands to access. Your AI agent gets them through one URL.
 
