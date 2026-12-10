@@ -22,6 +22,13 @@ Pipeworx is not a directory. It's a metered data gateway. The data sources behin
 
 Works with Claude Desktop, Cursor, Windsurf, and any MCP client.
 
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/pipeworx-io/pipeworx) lets you:
+
+- browse the server's tools and check its quality score
+- test the server online with [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## Ask anything
 
 ```
