@@ -95,14 +95,9 @@ fintech_company_deep_dive({ ticker: "AAPL" })
 - [Government Contracting](guides/govcon.md) — contract opportunities, contractor profiles, SBIR
 - [CLAUDE.md Template](guides/claude-md-template.md) — drop-in template to give any project live data access
 
-## Rate limits
+## Pricing
 
-| Tier | Daily limit | How |
-|------|-------------|-----|
-| Anonymous | 50 calls | No auth needed |
-| BYO Key | 200 calls | `X-API-Key` header |
-| Free account | 200 calls | [pipeworx.io](https://pipeworx.io) |
-| Paid | Unlimited | [pipeworx.io/account](https://pipeworx.io/account) |
+Free to try with no account. Plans and current limits: [pipeworx.io/pricing](https://pipeworx.io/pricing).
 
 ## Links
 
