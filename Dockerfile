@@ -5,4 +5,4 @@ FROM node:20-alpine
 # surface, so start + introspection complete fast and deterministically.
 # This matches the `remotes` entry in server.json. The full catalog of
 # thousands of tools is reachable at https://gateway.pipeworx.io/mcp.
-ENTRYPOINT ["npx", "-y", "mcp-remote@latest", "https://gateway.pipeworx.io/pipeworx-catalog/mcp"]
+ENTRYPOINT ["npx", "-y", "mcp-remote@0.18.1", "https://gateway.pipeworx.io/pipeworx-catalog/mcp"]
